@@ -1,0 +1,27 @@
+# Python/runtime noise
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environments
+.venv/
+venv/
+env/
+
+# IDE / OS local state
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Notebook checkpoints and generated outputs
+.ipynb_checkpoints/
+reports/generated/
+artifacts/
+
+# Logs and temporary files
+*.log
+*.tmp
